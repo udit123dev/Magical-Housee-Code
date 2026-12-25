@@ -1,0 +1,8 @@
+Original Magical Housee number caller, numbers 1-90.
+Generated for this app with Piper, speaker 13 of the en_US-libritts-high model.
+Source model: https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/libritts/high
+Model card: https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/libritts/high/MODEL_CARD
+Training dataset: LibriTTS train-clean-360, https://www.openslr.org/60/
+Dataset license: Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes: Generated new number announcements and used a 0.93 speech length scale.
+This pack does not include or imitate audio from PUBG MOBILE or its Sara character.

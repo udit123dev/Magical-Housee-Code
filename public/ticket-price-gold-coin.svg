@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 130">
+ <defs>
+  <linearGradient id="edge" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#ffe6a1"/><stop offset=".22" stop-color="#c97b10"/><stop offset=".46" stop-color="#ffe08b"/><stop offset=".7" stop-color="#be7008"/><stop offset="1" stop-color="#6d3505"/></linearGradient>
+  <radialGradient id="face" cx="34%" cy="25%" r="80%"><stop stop-color="#fff5b2"/><stop offset=".26" stop-color="#ffe080"/><stop offset=".54" stop-color="#ebb43a"/><stop offset=".72" stop-color="#f9cb59"/><stop offset=".89" stop-color="#c98215"/><stop offset="1" stop-color="#8f4b07"/></radialGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff6bd"/><stop offset=".2" stop-color="#ffd478"/><stop offset=".43" stop-color="#a95e08"/><stop offset=".64" stop-color="#f9dc83"/><stop offset=".84" stop-color="#b16b0b"/><stop offset="1" stop-color="#fff2ad"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff8d0" stop-opacity=".65"/><stop offset=".4" stop-color="#fff6c5" stop-opacity="0"/><stop offset=".76" stop-color="#fff5cf" stop-opacity=".14"/><stop offset="1" stop-color="#793608" stop-opacity=".18"/></linearGradient>
+ </defs>
+ <ellipse cx="64" cy="119" rx="53" ry="8" fill="#330407" opacity=".45"/>
+ <circle cx="64" cy="67" r="58" fill="url(#edge)" stroke="#8b4b07" stroke-width="1.7"/>
+ <circle cx="64" cy="66" r="56.1" fill="none" stroke="#ffe691" stroke-width="4.2" stroke-dasharray="1 1.6"/>
+ <circle cx="64" cy="61" r="58" fill="url(#rim)" stroke="#f9d982" stroke-width="1.5"/>
+ <circle cx="64" cy="61" r="55.6" fill="none" stroke="#8a4807" stroke-width="1.5" stroke-dasharray=".7 1.8"/>
+ <circle cx="64" cy="61" r="51" fill="url(#face)" stroke="#ae670d" stroke-width="1.4"/>
+ <circle cx="64" cy="61" r="47.5" fill="none" stroke="#fff0a0" stroke-width="1.4"/>
+ <circle cx="64" cy="61" r="44.5" fill="none" stroke="#a36a16" stroke-width=".75" opacity=".8"/>
+ <circle cx="64" cy="61" r="43" fill="url(#shine)"/>
+ <path d="M15 50C19 23 39 9 65 9" fill="none" stroke="#fff5c7" stroke-width="1.5" stroke-linecap="round" opacity=".8"/>
+</svg>

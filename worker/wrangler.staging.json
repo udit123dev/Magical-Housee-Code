@@ -1,0 +1,40 @@
+{
+  "name": "magical-housee-staging",
+  "main": "../dist/server/index.js",
+  "compatibility_date": "2026-05-15",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "no_bundle": true,
+  "assets": {
+    "directory": "../dist/client"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "magical-housee-staging",
+      "database_id": "7c7d079b-a46b-47fd-a888-a559aaf4e133"
+    }
+  ],
+  "vars": {
+    "SUPABASE_PLAYER_AUTH_ENABLED": "true",
+    "FACEBOOK_LOGIN_ENABLED": "false",
+    "TRUST_SITES_IDENTITY_HEADERS": "false",
+    "SUPABASE_URL": "https://zvtqsqcklgaypuhybvec.supabase.co",
+    "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_h2gMl1sHYwZQWRgi_X05ew_e3yp7GEK",
+    "STAGING_EMAIL_AUTH_ENABLED": "true"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "rules": [
+    {
+      "type": "ESModule",
+      "globs": [
+        "**/*.js",
+        "**/*.mjs"
+      ]
+    }
+  ],
+  "workers_dev": true
+}

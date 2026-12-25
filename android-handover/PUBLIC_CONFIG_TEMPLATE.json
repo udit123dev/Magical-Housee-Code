@@ -1,0 +1,9 @@
+{
+  "apiBaseUrl": "https://magicalhousee.com/api",
+  "supabaseUrl": "https://<project-ref>.supabase.co",
+  "supabaseAnonKey": "sb_publishable_<public-key>",
+  "webDomain": "https://magicalhousee.com",
+  "appScheme": "com.magicalhousee.game",
+  "androidPackageName": "com.magicalhousee.game",
+  "_notes": "Public configuration only. Never insert service-role secrets, encryption keys, signing keys or administrator credentials. Use isolated test project values for staging."
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.magicalhousee.game",
+      "sha256_cert_fingerprints": [
+        "73:6F:64:ED:D1:13:E7:79:35:4D:04:4E:14:14:42:BD:17:A6:E4:EF:C6:ED:9D:82:F3:D9:0B:49:9C:31:03:DE"
+      ]
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "Magical Housee",
+  "short_name": "Housee",
+  "id": "/",
+  "description": "Play live Magical Housee rounds with friends.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#230005",
+  "theme_color": "#6b0b16",
+  "icons": [{ "src": "/app-icon-square.png", "sizes": "1254x1254", "type": "image/png", "purpose": "any" }]
+}

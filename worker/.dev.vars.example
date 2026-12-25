@@ -1,0 +1,6 @@
+SUPABASE_PLAYER_AUTH_ENABLED=true
+SUPABASE_URL=https://<test-project-ref>.supabase.co
+SUPABASE_PUBLISHABLE_KEY=sb_publishable_<test-public-key>
+FACEBOOK_LOGIN_ENABLED=false
+PLAYER_CONTACT_ENCRYPTION_KEY=<generate-test-key-in-private-local-file>
+GAM_REWARDED_AD_UNIT=
